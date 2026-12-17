@@ -101,7 +101,7 @@
     <p class="caption">
       <strong>PrefNBV.</strong> The target is occluded in the initial view. A view scorer trained offline on GPT-4o view preferences selects the next-best view, where the target is visible, without querying a VLM on the robot.
     </p>
-    <p class="tldr">TLDR: A VLM teaches a lightweight network which camera view is best for grasping, so the robot needs no VLM queries or view rendering at deployment.</p>
+    <p class="tldr">TLDR: PrefNBV distills offline VLM viewpoint preferences into a lightweight network that selects the next-best view, with no VLM queries or candidate rendering at deployment.</p>
   </section>
 
   <section>
