@@ -120,16 +120,9 @@
     <h2>Video</h2>
     <!-- 16:9 frame, like an embedded YouTube player -->
     <div class="video-frame">
-      <video controls playsinline preload="metadata" poster="resources/video_poster.jpg">
-        <source src="resources/prefnbv_demo.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
-      <!-- TODO: once the video is on YouTube, delete the <video> above and use this instead
-           (replace VIDEO_ID with the id after "watch?v="):
-      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="PrefNBV video"
+      <iframe src="https://www.youtube-nocookie.com/embed/5Qib1pcp6wg" title="PrefNBV video"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen></iframe>
-      -->
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
     </div>
   </section>
 
